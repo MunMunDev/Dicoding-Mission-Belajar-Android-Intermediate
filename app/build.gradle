@@ -77,4 +77,7 @@ dependencies {
 
     // Glide
     implementation libs.glide
+
+    // datastore
+    implementation(libs.androidx.datastore.preferences)
 }
